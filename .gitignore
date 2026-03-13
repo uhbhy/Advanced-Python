@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+Include/
+Lib/
+Scripts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment variables
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks (if used)
+.ipynb_checkpoints/
